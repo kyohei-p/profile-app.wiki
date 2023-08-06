@@ -1,7 +1,8 @@
+```mermaid
 erDiagram
 
-users ||--o{ skills: ""
-categories ||--o{ skills:"
+users||--o{ skills: ""
+categories||--o{ skills:""
 
 users {
   integer user_id PK
@@ -17,8 +18,6 @@ users {
 categories {
   integer category_id PK
   string name
-  datetime created_at
-  datetime updated_at
 }
 
 skills {
@@ -30,3 +29,4 @@ skills {
   integer user_id FK
   integer category_id FK
 }
+```
